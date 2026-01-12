@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style/phone1.css">
+    <script defer src="js/nav-view.js"></script>
+    <script defer src="js/firts.js"></script>
+    <script defer src="js/nex.js"></script>
+    <script defer src="js/menu.js"></script>
+    <script defer src="js/times.js"></script>
+    <script defer src="js/dateTimes.js"></script> 
+    <script defer src="js/pp.js"></script>
+    <script defer src="js/slider.js"></script>
+    <script defer src="js/uesrs.js"></script>
+    <script defer src="js/screen.js"></script>
+    <script defer src="js/dabbbb.js"></script>
+    <script defer src="js/phone.js"></script>
+    <script defer src="js/calcaltor.js"></script>
+    <script defer src="js/btns-call.js"></script>
+    <script defer src="js/password.js"></script>
+    <script defer src="js/answer.js"></script>
+    <script defer src="js/settting.js"></script>
+    <title>document</title>
+</head>
+<body>
+ <div class="phone">
+       <div class="phone-card"   style="background: url('images/iphone.jpg')no-repeat;">
+                   <div class="phone-nav">
+                      <!-- <h3 class="name-phone">IROZO</h3> -->
+                      <div id="div" class="phone-jack"></div>
+                      <div class="phone-webcam"></div>
+                      <div class="phone-webcam1"></div>
+                   </div>
+                   <div class="nav-bottom">
+                     <div class="allbutton">
+                        <div class="power"></div>
+                     </div>
+                  </div>
+                    
+             <div onclick="navViewp()" class="nav-view deee">  
+
+               <div class="nav-wraper-all">
+                  <ul class="wraper-allsz">
+                   <!-- <span class="items-wraper"><i class="fa fa-exchange" aria-hidden="true"></i></span> -->
+                   <span class="items-wraper"><sup class="">5G lite</sup><i class="fa fa-signal" aria-hidden="true"></i></span>
+                   <span class="items-wraper  battery">100%<i class="fa fa-battery-full" aria-hidden="true"></i></span>
+                   <span class="items-wraper hour"><span id="hrs"></span><span class="pointeur">:</span><span id="mins"></span><i class="wraper-time"></i></span>
+                 </ul>
+             </div>
+                 <div class="button-open-view"></div>
+                 <div  onclick="navViewC()" class="button-close-view" id="button-close"></div>
+                 <div class="first1">
+                               <input class="input-range" type="range" value="0">
+                               <input class="input-range" type="range" value="0">
+                               <div class="card-first phone">
+                               <div class="first-data">
+                                 <div class="data-button"></div>
+                                 <p class="set sets">mobile</p> 
+                              </div>
+                           </div>
+                               <!-- costome-first -->
+                            <div class="seting phone center"><i class="fa fa-cog" aria-hidden="true"></i></div>
+                            <div class="seting phone center"><i class="fa fa-video-camera" aria-hidden="true"></i></div>
+                            <div class="seting phone center">&#x26b2;</div>
+                            <div class="seting phone center"><i class="fa fa-plane" aria-hidden="true"></i> </div>
+                            <div class="seting phone center"><i class="fa fa-clock-o" aria-hidden="true"></i> </div>
+                            <div class="seting phone center">&#X26A0;</div>
+                            <div class="seting phone center"><i class="fa fa-assistive-listening-systems" aria-hidden="true"></i></div>
+                         
+                            <div class="seting-set phone center"><i class="fa fa-wifi" aria-hidden="true"></i></div>
+                            <div class="seting-set phone center"><i class="fa fa-bluetooth-b" aria-hidden="true"></i></div>
+                            <!-- <div class="seting-set phone center"><i class="fa fa-volume-up" aria-hidden="true"></i></div>                                                        <div class="seting-set phone center"><i class="fa fa-exchange" aria-hidden="true"></i></div> -->
+                             <!-- <div class="seting-set phone center"><i class="fa fa-battery-full" aria-hidden="true"></i></div> -->
+                             <!-- <div class="seting-set phone center"><i class="fa fa-sun-o" aria-hidden="true"></i></div> -->
+                            <!-- <div class="seting-set phone center">&times;</div> -->
+                            <!-- <div class="seting-set phone center"><i class="fa fa-paper-plane" aria-hidden="true"></i></div>  -->
+                            <!-- <div class="seting-set phone center"><i class="fa fa-signal" aria-hidden="true"></i></div>  -->
+                     </div>  
+                </div>
+                        <div class="phone-password">
+                            <div id="container-password-and-shotcut">
+                                  <div id="container-password">
+                                    <p class="error"></p>
+
+                                    <div class="screen">
+                                       <input type="password" name="" id="screen-pass" maxlength="4">
+                                       <button onclick="src.value=''" class="delete">&times;</button>
+                                    </div>
+                                      <div class="number-pass">
+                                       <div class="print">
+                                          <button class="btns-printf">1</button>
+                                          <button class="btns-printf">2</button>
+                                          <button class="btns-printf">3</button>
+                                      </div>
+                                      <div class="print">
+                                          <button class="btns-printf">4</button>
+                                          <button class="btns-printf">5</button>
+                                          <button class="btns-printf">6</button>
+                                      </div>
+                                      <div class="print">
+                                          <button class="btns-printf">7</button>
+                                          <button class="btns-printf">8</button>
+                                          <button class="btns-printf">9</button>
+                                      </div>
+                                      <div class="print">
+                                          <button type="submit" class="btn-valide"></button>
+                                      </div>
+                                      </div>
+                                  </div>
+                                  <!-- shocut camera et params -->
+                                   <div class="shocut-home">
+                                       <div class="cam">
+                                         <i class="fa fa-camera" aria-hidden="true"></i>
+                                      </div>
+                                        <div class="home">
+                                           <i class="fa fa-home" aria-hidden="true"></i>
+                                       </div>
+                                   </div>
+                                  <!-- shocut camera et params -->
+                            </div>
+                        </div>
+            <div class="AllExisteOnHome">
+                <div class="phone-desk">
+                          <div class="desk-call call-dd">
+                            <img id="phone-img" class="btn-dd-phone"  src="iphone/Capturedd.PNG" alt="" srcset=""></i>
+                            <p class="dd-phone-name">phone</p> 
+                         </div>
+                    <div class="desk-button btn-dd" id="btn-dd"></div>
+                       <div class="desk-msg msg-call ">
+                       <img class="btn-dd-smg" src="iphone/msg-iphone.png" alt="" srcset=""></i>
+                                   <p class="dd-smg-name">message</p>
+                     </div>
+                              
+               </div>
+                  
+               <div class="phone-homPage">
+                   <di class="img-homPage">
+                     <img id="calculator" class="home calculator-home calcaltor" src="iphone/cal-pomme.png" alt="">
+                     <p class="name- calculator-home-calculator">calculator</p>
+                   </di>
+
+                   <div class="dateTimes-zone">
+                     <div class="timesZone"></div>
+                     <div class="dateZone"><sub class="my-date"></sub></div>
+                    </div>
+                    
+                    <di class="img-homPage">
+                     <img id="users"   class="home contact-home" src="iphone/contact-google.png" alt="myContact">
+                     <p class="name-home users-home-users">users</p>
+                   </di>
+                   <di class="img-homPage">
+                     <img class="home home-galerie" src="iphone/music-pomme.png" alt="">
+                     <p class="name-home  galerie-home-galerie">music</p>
+                   </di>
+                  
+                 </div>
+                       <div class="homPageView">
+                              <!-- calculatorOFMyApp -->
+                           <div class="calculatorOFMyApp">
+                                     <span class="britgness">
+                                      <div class="darkMode">&#X205D;</div>
+                                       <!-- change mode calculator -->
+                                       <div class="sonny">
+                                            <small class="darl1"></small>
+                                            
+                                       </div>
+                                     </span>
+                                 <div class="ecranCalculattor">
+                                  <input class="input-cal"type="text" id="screen"placeholder="0">
+                                </div>  
+                                <div class="buttonCal"></div>  
+                                  <!-- calculatorOFMyApp -->
+                                  <div class="templat-cal">
+                                       <div class="row-cal">
+                                            <button onclick="backch()" class="btns-cal btn-row red-color">CE</button>
+                                            <button onclick="fact()" class="btns-cal btn-row">x!</button>
+                                            <button class="btns-cal btn-row">(</button>
+                                            <button class="btns-cal btn-row">)</button>
+                                            <button class="btns-cal btn-row">%</button>
+                                            <button onclick="screen.value=''" class="btns-cal btn-row green-color">AC</button>
+                                       </div>
+                                       <div class="row-cal">
+                                            <button onclick="sin()" class="btns-cal btn-row">sin</button>
+                                            <button onclick="pi()" class="btns-cal btn-row">pi</button>
+                                            <button class="btns-cal btn-row">7</button>
+                                            <button class="btns-cal btn-row">8</button>
+                                            <button class="btns-cal btn-row">9</button>
+                                            <button  class="btns-cal btn-row">/</button>
+                                       </div>
+                                       <div class="row-cal">
+                                            <button onclick="cos()" class="btns-cal btn-row">cos</button>
+                                            <button onclick="log()" class="btns-cal btn-row">log</button>
+                                            <button class="btns-cal btn-row">4</button>
+                                            <button class="btns-cal btn-row">5</button>
+                                            <button class="btns-cal btn-row">6</button>
+                                            <button class="btns-cal btn-row">*</button>
+                                       </div>
+                                       <div class="row-cal">
+                                            <button onclick="tan()" class="btns-cal btn-row">tan</button>
+                                            <button onclick="sqrt()" class="btns-cal btn-row">~</button>
+                                            <button class="btns-cal btn-row">1</button>
+                                            <button class="btns-cal btn-row">2</button>
+                                            <button class="btns-cal btn-row">3</button>
+                                            <button class="btns-cal btn-row">-</button>
+                                       </div>
+                                       <div class="row-cal">
+                                            <button onclick="e()" class="btns-cal btn-row">e</button>
+                                            <button onclick="pow()" class="btns-cal btn-row">^</button>
+                                            <button class="btns-cal btn-row">0</button>
+                                            <button class="btns-cal btn-row">.</button>
+                                            <button onclick="screen.value=eval(screen.value)" class="btns-cal btn-row">=</button>
+                                            <button class="btns-cal btn-row">+</button>
+                                       </div>
+                                  </div>
+                           </div>
+
+                           <!-- end calculator -->
+                       </div>
+                       <div class="phone-call-sim-card">
+                        <div class="top-nav-phone"></div>
+                             <div class="getNumber">
+                              <i onclick="screenC.value=''" class="fa fa-edit" aria-hidden="true"></i>
+                              <input class="myNumber" type="text"  id="screenNumber">
+                             </div>
+                        <div class="keyboard-myPhone">
+                           <div class="rowsCall">
+                               <button class="btns-call caall">1</button>
+                               <button class="btns-call caall">2</button>
+                               <button class="btns-call caall">3</button>
+                           </div>
+                           <div class="rowsCall">
+                               <button class="btns-call caall">4</button>
+                               <button class="btns-call caall">5</button>
+                               <button class="btns-call caall">6</button>
+                           </div>
+                           <div class="rowsCall">
+                               <button class="btns-call caall">7</button>
+                               <button class="btns-call caall">8</button>
+                               <button class="btns-call caall">9</button>
+                           </div>
+                           <div class="rowsCall">
+                               <button class="btns-call caall">*</button>
+                               <button class="btns-call caall">0</button>
+                               <button class="btns-call caall">#</button>
+                           </div>
+                            <!-- <div class="call-keyboard"> -->
+                                       <i class="fa fa-phone enable-key" aria-hidden="true"></i>
+                                       <i class="fa fa-user " aria-hidden="true"></i>
+                                       <i class="fa fa-comment " aria-hidden="true"></i>
+                                       <!-- <i class="fa fa-user " aria-hidden="true"></i>
+                                       
+                                       <i class="fa fa-comment " aria-hidden="true"></i> -->
+                                        
+                                 <!-- enable key -->
+                                      
+                                 
+                              <!-- </div> -->
+                      </div> 
+                             
+                                 
+                              
+                            
+                     </div>
+                     <!-- other app -->
+                 <div id="flambo" class="flambo">
+                  <div onclick="openPpopup()" class="flamb scrolls">>></div>
+                  <div class="nex-cam">
+                     <div class="cam-text">
+                         <div class="load-lg">
+                              <div class="load"></div>
+                         </div>      
+                     </div>
+                     <span onclick="closePpopup()" class="power-times">&times;</span>
+                  </div>
+                 </div>
+                 <!-- homePage of all app -->
+                     <!-- <div class="close-allApp">
+                        <div class="close-left">
+                           <span class="btnleft">&#X21C0;</span>
+                        </div>
+
+                        <div class="close-right">
+                           <span class="btnright">&#X21BC;</span>
+                        </div>
+                     </div> -->
+                 <!-- homePage of all app -->
+                  
+            </div>
+                  
+               <div class="all-times-allDays" style="background: url('images/iphone.jpg')no-repeat;">
+                  <div class="slider-container">
+                     <div class="slider">
+                         <div class="slide active">
+                             <div class="menu-img-phones">
+                                <div class="menu-img-phone">
+                                 <img class="cal-app" src="iphone/cal-pomme.png" alt="">
+                                 <p class="all-name-app calculator-name-app">calculator</p>
+                                </div>
+                                <div class="menu-img-phone">
+                                 <img class="whatsapp-app" src="images/whatsapp.png" alt="">
+                                 <p class="all-name-app name-zap">whatsapp</p>
+                                </div>
+                                <div class="menu-img-phone">
+                                 <img class="xender-app" src="iphone/calenda-pomme.png" alt="">
+                                 <p class="all-name-app xender-name">xender</p>
+                                </div>
+                                <div class="menu-img-phone">
+                                 <img class="duolingo" src="iphone/note-pomme.png" alt="">
+                                 <p  class="all-name-app  duolingo-name">notes</p>
+                                </div>
+                                <div class="menu-img-phone">
+                                 <img class="horloge-app" src="iphone/horloge-pomme.png" alt="">
+                                 <p class="all-name-app  horloge-nam">horloge</p>
+                                </div>
+                                <div class="menu-img-phone">
+                                 <img class="camr-app" src="images/camera.png" alt="">
+                                 <p class="all-name-app camera-nam">camera</p>
+                                </div>
+                                <div class="menu-img-phone">
+                                 <img class="pomme-aple" src="iphone/Capture.PNG" alt="">
+                                 <!-- ffffffffff -->
+                                 <p class="all-name-app flirc-nam">reglage</p>
+                                 <div class="create-my-setting-with-all-confuguration">
+                                       <h5 class="title-name-config">parametres....</h5>
+                                       <div class="config-app">
+                                                <div class="cdn-config">
+                                                 <i class="fa fa-wifi  bx-w" aria-hidden="true"></i>
+                                                 <p class="title-config">wifi></p>
+                                                 <!-- create other app -->
+                                                </div>
+                                                <div class="cdn-config">
+                                                 <i class="fa fa-signal bx-w" aria-hidden="true"></i>
+                                                 <p class="title-config">point d'acces et partage></p>
+                                                 
+                                                 <!-- create other app -->
+                                                </div>
+                                                <hr>
+                                       </div>
+                                       <!-- all-config -->
+                                 </div>
+                                </div>
+                                <div class="menu-img-phone">
+                                 <img class="vimeo" src="iphone/icloud-pomme.png" alt="">
+                                 <p class="all-name-app vimeo-name">icloud</p>
+                                </div>
+                                <div class="menu-img-phone">
+                                 <img class="music-app" src="iphone/music-pomme.png" alt="">
+                                 <p class="all-name-app galerie-name">music</p>
+                                </div>
+                                <div class="menu-img-phone">
+                                 <img class="app-merteo" src="iphone/app-merteo.png" alt="">
+                                 <p class="all-name-app ticktok-name">meteo</p>
+                                </div>
+                                <div class="menu-img-phone">
+                                 <img class="calenda2" src="iphone/video-pomme.png" alt="">
+                                 <p class="all-name-app chrom-name">video</p>
+                                </div>
+                                <div class="menu-img-phone">
+                                 <img class="youtube-app"  src="images/youtube.png" alt="">
+                                 <p class="all-name-app youtube-name">youtube</p>
+                                </div>
+                             </div>
+                             <!-- Lorem ipsum, dolor sit amet consectetur adipisicing. -->
+                        
+                         <!-- get all app in our phone -->
+                         </div>
+                         
+                         <div class="slide">
+                             
+                           <div class="menu-img-phones">
+                              <div class="menu-img-phone">
+                                 <img class="cal-app" src="iphone/cal-pomme.png" alt="">
+                               <p class="all-name-app calculator-name-app">calculator</p>
+                              </div>
+                              <div class="menu-img-phone">
+                               <img class="cal-app" src="images/file.png" alt="">
+                               <p class="all-name-app name-boite">files</p>
+                              </div>
+                              <div class="menu-img-phone">
+                               <img class="cal-app" src="images/xender.png" alt="">
+                               <p class="all-name-app xender-name">xender</p>
+                              </div>
+                              <div class="menu-img-phone">
+                               <img id="robo_gpt" class="duolingo" src="images/robot_PNG23.png" alt="">
+                               <p  class="all-name-app  duolingo-nameaa">gpt</p>
+                              </div>
+                              <div class="menu-img-phone">
+                               <img class="cal-app" src="iphone/battement-pomme.png" alt="">
+                               <p class="all-name-app  horloge-nam">batement</p>
+                              </div>
+                              <div class="menu-img-phone">
+                               <img class="cal-app-ffff" src="images/facebook.png" alt="">
+                               <p class="all-name-app camera-nam">facebook</p>
+                              </div>
+                              <div class="menu-img-phone">
+                               <img class="cal-app" src="iphone/imagesgg.png" alt="">
+                               <!-- ffffffffff -->
+                               <p class="all-name-app google-name">google</p>
+                              </div>
+                              <div class="menu-img-phone">
+                               <img class="vimeo" src="iphone/pomme-home.png" alt="">
+                               <p class="all-name-app hhh-name">home</p>
+                              </div>
+                              <div class="menu-img-phone">
+                               <img id="cal-app" class="cal-app" src="images/galerie.png" alt="">
+                               <p class="all-name-app galerie-nameggg">galerie</p>
+                               <div class="all-gallery">
+                                 <!-- <i class="fa fa-camera" aria-hidden="true"></i>
+                                 <i style="color: red;" class="fa fa-home" aria-hidden="true"></i>
+                                 <i style="color: red;" class="fa fa-cog" aria-hidden="true"></i>
+                                 <i style="color: red;" class="fa fa-share-square" aria-hidden="true"></i>
+                                 <i style="color: red;" class="fa fa-google" aria-hidden="true"></i>
+                                 <i style="color: red;" class="fa fa-file" aria-hidden="true"></i>
+                                 <i style="color: red;" class="fa fa-search" aria-hidden="true"></i> -->
+                                   <div class="container-name-gallery">
+                                         <div class="name1">google</div>
+                                         <div class="name2">photos</div>
+                                         <div class="name3">r</div>
+                                   </div>
+
+                                     <div class="container-all-pictures">
+                                          <div class="container-pictures active">
+                                              <div class="import-pictures-videos">
+                                                    <img src="images/23.jpg" alt="">
+                                                    <img src="images/black-clover-i152417.jpg" alt="">
+                                                    <img src="images/20 [www.win-7themes.blogspot.com].jpg" alt="">
+                                                    <img src="images/one-piece-banner.jpeg" alt="">
+                                                    <img src="images/cod black ops 35 [vikitech].jpg" alt="">
+                                                    <img src="images/project-img.jpg" alt="">
+                                                    <video src="videos/bamii.mp4" controls></video>
+
+                                                    <img src="images/pexels-photo-207529.jpeg" alt="">
+                                                    <img src="images/24.jpg" alt="">
+                                                    <img src="images/Jujutsu_Kaisen_Movie_Zero.webp" alt="">
+                                                    <img src="images/33.jpg" alt="">
+                                                    <img src="images/pirates_14.jpg" alt="">
+                                                    <img src="images/service-1.jpg" alt="">
+                                                    <img src="images/FB_IMG_16512553279390987.jpg" alt="">
+                                                    <img src="images/ferrari 21 [vikitech].jpg" alt="">
+                                                    <img src="images/starcraft ii - 19 [vikitech] .jpg" alt="">
+                                                    <video src="videos/VIDEO_1742102033378.mp4" controls></video>
+                                                    <img src="images/gta5_3.jpg" alt="">
+                                                
+                                                    <img src="images/Eiffel tower.jpg" alt="">
+                                                    <img src="images/25 [www.win-7themes.blogspot.com].jpg" alt="">
+                                                    <video src="videos/VIDEO_1742100833898.mp4" controls></video>
+                                                    <img src="images/Dup(01)ilove my life.jpg" alt="">
+                                                    <img src="images/33.jpg" alt="">
+                                                     
+                                                   
+                                                
+                                              </div>   
+                                          </div>
+                                          <div class="container-pictures">
+                                              <div class="import-pictures-videos">
+                                                   <div class="searchcat-pic">
+                                                       <div class="my-rech">
+                                                         <!-- <i class=" fa fa-search" aria-hidden="true"></i> -->
+                                                            <input type="search" name="" id="" placeholder="reherchez dans vos photos">
+                                                       </div>
+                                                       <div class="my-plane">
+                                                         <i class=" fa fa-search" aria-hidden="true"></i>
+                                                       </div>
+                                                       <div class="my-text-">
+                                                            <div class="text-bt">
+                                                               revenez plus tard
+                                                            </div>
+                                                       </div>
+                                                       <div class="my-last-text">
+                                                         <div class="text-bts">
+                                                          pour vous aidez a les trouver plus rapidement
+                                                          ,nous reorganisons vos photos...
+                                                         </div>
+                                                       </div>
+                                                   </div>
+
+
+                                                    <div class="simple-text">votre activiter</div>
+
+                                                    <p class="favoris">
+                                                      &star; favoris
+                                                    </p>
+                                                    <p class="favoris">
+                                                      <i class=" fa fa-clock-o" aria-hidden="true"></i>recemments ajouters
+                                                    </p>
+                                                    <hr>
+    
+                                                    <div class="categorie">categories</div>
+                                                    <p class="favoris">
+                                                      <i class=" fa fa-podcast" aria-hidden="true"></i>capture d'ecran
+                                                    </p>
+                                                    <hr>
+                                                    <p class="favoris">
+                                                      <i class=" fa fa-user-o" aria-hidden="true"></i>selfies
+                                                    </p>
+                                                    <hr>
+
+                                                    <p class="favoris">
+                                                      <i class=" fa fa-send" aria-hidden="true"></i>videos
+                                                    </p>
+                                                    <hr>
+                                                    <p class="favoris ">
+                                                      <i class=" fa fa-arrow" aria-hidden="true">>>></i>photos et videos a 360<sup>o</sup>
+                                                    </p>
+                                                    <hr>
+                                                    <p class="favoris ">
+                                                      <i class="f" aria-hidden="true">&phone;</i>photoScan
+                                                    </p>
+                                                    <hr>
+
+                                                    <p class="favoris ">
+                                                      <i class="gh" aria-hidden="true">&TildeTilde;</i>photos animees
+                                                    </p>
+                                                     <hr>
+
+                                                     <div class="create">creations</div>
+
+                                                     <div class="three-starst"> &star; &star; &star; creations entregistrees</div>
+                                                     <hr>
+                                                <!-- jwjndx -->
+                                              </div>   
+                                          </div>
+                                          <div class="container-pictures">
+                                              <div class="import-pictures-videos">
+                                                      <div class="partage">
+                                                            <div class="scroll-partage">
+                                                               <span class="c-tb">creer un album partage</span>
+                                                               <span class="c-tb">partager avec un contact</span>
+                                                               
+                                                            </div>
+
+                                                            <div class="mb-xl">
+                                                                  <div class="img">
+                                                                     <img src="images/25 [www.win-7themes.blogspot.com].jpg" alt="">
+                                                                  </div>
+                                                                  <div class="txt-title">
+                                                                     <p>partagez automatiquement tout ou partie de vos photo</p>
+                                                                     <p><a href="">partagez avec vos contact</a></p>
+                                                                  </div>
+                                                            </div>
+                                                            <p class="sl-">albums et survenirs</p>
+
+                                                            <div class="container-partage -ptgl-">
+                                                               <div class="pl-">
+                                                                  <i class=" pk-l fa fa-podcast-mor" aria-hidden="true">+</i>
+                                                                  <p>creer et patagez un album</p>
+                                                               </div>
+                                                               <div class="pl-">
+                                                                  <i class=" pk-l fa fa-podcast" aria-hidden="true"></i>
+                                                                  <p>creer un albums pour famille</p>
+                                                               </div>
+                                                               <div class="pl-">
+                                                                   <i class=" pk-l fa fa-users" aria-hidden="true"></i>
+                                                                   <p>creer l'album d'un evernement</p>
+
+                                                               </div>
+                                                               <div class="pl-">
+                                                                  <i class=" pk-l fa fa-pencil" aria-hidden="true"></i>
+                                                                  <p>creer un album de  voyage</p>
+                                                               </div>
+                                                            </div>
+                                                            <!-- hdhd -->
+                                                      </div>
+                                                
+                                              </div>   
+                                          </div>
+                                          <div class="container-pictures">
+                                              <div class="import-pictures-videos">
+                                                   <div class="createDiaporama">
+                                                          <h3>decouvrez</h3>
+                                                          <div class="createAaaalll">
+                                                            <div class="child1">album photos</div>
+                                                            <div class="child2"></div>
+                                                            <div class="child3"></div>
+                                                          </div>
+                                                   </div>
+                                                
+                                              </div>   
+                                          </div>
+                                       <div class="btn-all-items">
+                                            <div class="oddd">
+                                             <div class="cdn-icones active">
+                                             <i  class="fa fa-file" aria-hidden="true"></i>
+                                             <p>photos</p>
+                                            </div>
+                                            <div class="cdn-icones">
+                                             <i  class="fa fa-search" aria-hidden="true"></i>
+                                             <p>recherche</p>
+                                            </div>
+                                            <div class="cdn-icones">
+                                             <i  class="fa fa-share-square" aria-hidden="true"></i>
+                                             <p>partage</p>
+                                            </div>
+                                            <div class="cdn-icones">
+                                             <i  class="fa fa-users" aria-hidden="true"></i>
+                                             <p>bibliotheques</p>
+                                            </div>
+                                            </div>
+                                       </div>
+                                     </div>
+                               </div>
+                              </div>
+                              <div class="menu-img-phone">
+                               <img  class="cal-app" src="images/ticktok.png" alt="">
+                               <p class="all-name-app ticktok-namett">tictok</p>
+                              </div>
+                              <div class="menu-img-phone">
+                               <img  class="cal-app" src="images/chrome.png" alt="">
+                               <p class="all-name-app chrom-namegg">chrome</p>
+                              </div>
+                              <div class="menu-img-phone">
+                               <img  class="play-app"  src="iphone/play-stor.png" alt="">
+                               <p class="all-name-app youtube-nameeee">youtube</p>
+                              </div>
+                           </div>
+
+                               <div class="my-gpt">
+                                         <div class="chat-gpt">
+                                                 <div class="holo">
+                                                         <div class="nav-chat">
+                                                               <span class="chat-menu seting-chat"><i class="fa fa-align-left" aria-hidden="true"></i>
+                                                               
+                                                                     <div class="item-gpt">
+                                                                           <div class="gpt-answer">
+                                                                                <div class="about-it">
+                                                                                           <input type="search" id="" placeholder="search">
+                                                                                             <p class="text-gpt">chatGPT</p>
+                                                                                             <P class="explore">explore GPTS</P>
+                                                                                             <hr>
+                                                                                                 <p class="tt"> today ...</p>
+                                                                                             <span class="nnnom">nom inconu, desole</span>
+                                                                                             <hr>
+
+                                                                                </div>  
+                                                                                <i class="fa fa-user-o dddddddd" aria-hidden="true"></i>     
+                                                                                 <small class="my-acount-gpt">user acount</small>
+                                                                                 <div class="gpt-about">
+                                                                                       <div class="open-my-seting">...</div>
+                                                                                       <div class="mini-infos-gpt">
+                                                                                             <div class="return">
+                                                                                               <span class="close-seting-gpt"><i class="fa fa-mail-reply" aria-hidden="true"></i>settings</span>                  
+                                                                                             </div>
+                                                                                             <div class="info-seting-acount">
+                                                                                                            <div class="gmail-acount">
+                                                                                                               <i class="fa fa-user-o groupe-ss" aria-hidden="true"></i> 
+                                                                                                               <p class="gmail">regis claude</p>
+                                                                                                            </div>          
+                                                                                                            <div class="gmail-acount">
+                                                                                                               <i class="fa fa-comment-o  user-mail-gpt" aria-hidden="true"></i> 
+                                                                                                               <p class="gmail">regisclaude@gmail.com</p>
+                                                                                                            </div>          
+                                                                                                            <div class="gmail-acount">
+                                                                                                               <i class="fa fa-file ff-files" aria-hidden="true"></i> 
+                                                                                                               <p class="gmail">all questions save</p>
+                                                                                                            </div>          
+                                                                                                            <div class="gmail-acount">
+                                                                                                               <i class="fa fa-thumb-tack cccccaaaa" aria-hidden="true"></i> 
+                                                                                                               <p class="gmail">my data control</p>
+                                                                                                            </div>          
+                                                                                                            <div class="gmail-acount">
+                                                                                                               <i class="fa fa-send sendffff" aria-hidden="true"></i> 
+                                                                                                               <p class="gmail">send gpt</p>
+                                                                                                            </div>          
+                                                                                                            <div class="gmail-acount">
+                                                                                                               <i class="fa fa-envelope-open" aria-hidden="true"></i> 
+                                                                                                               <p class="gmail">custum instruction</p>
+                                                                                                            </div>          
+                                                                                                            
+                                                                                                            <div class="gmail-acount">
+                                                                                                               <i class="fa fa-podcast  ggggdsjdhd" aria-hidden="true"></i> 
+                                                                                                               <p class="gmail">helper center</p>
+                                                                                                            </div>          
+                                                                                                            <div class="gmail-acount">
+                                                                                                               <i class="fa fa-bell-o" aria-hidden="true"></i> 
+                                                                                                               <p class="gmail">all notification</p>
+                                                                                                            </div>          
+                                                                                                            <div class="gmail-acount">
+                                                                                                               <i class="fa fa-microphone" aria-hidden="true"></i> 
+                                                                                                               <p class="gmail">main language
+                                                                                                               </p>
+                                                                                                               
+                                                                                                            </div>          
+                                                                                                            <div class="gmail-acount">
+                                                                                                               <small class="best">
+                                                                                                                  for best result,select the language you
+                                                                                                                  mainly speak if i'ts no listed it may still
+                                                                                                                  be supported via auto detectio
+                                                                                                               </small>  
+                                                                                                               <p class="gmail">generator</p>
+                                                                                                            </div>   
+                                                                                                            
+                                                                                                            <div class="gmail-acount">
+                                                                                                               <i class="fa fa-microphone" aria-hidden="true"></i> 
+                                                                                                               <p class="gmail  greenfff">chat GPT version 3.5 </p>
+                                                                                                              
+                                                                                                               
+                                                                                                            </div> 
+                                                                                                            <div class="gmail-acount">
+                                                                                                               <i class="fa fa-sign-out fdfdfdgfdr" aria-hidden="true"></i> 
+                                                                                                               <p class="gmail  bdsjdg">Sign In</p>
+                                                                                                              
+                                                                                                               
+                                                                                                            </div> 
+                                                                                             </div>
+                                                                                       </div>
+                                                                                 </div>
+                                                                                 
+                                                                           </div>
+                                                                     </div>
+                                                                </span>
+                                                               <span class="chat-menu get-more"><i class="fa fa-thumb-tack" aria-hidden="true">Get plus</i></span>
+                                                               <span class="chat-menu my-edit-chat"><i class="fa fa-pencil" aria-hidden="true"></i></span>
+                                                               <span class="chat-menu my-three"><i class="fa fa-ellipsis-v" aria-hidden="true"></i></span>
+                                                         </div>
+                                                      <div class="form-gpt">
+
+                                                                 <div id="mainggg">
+                                                                     <div id="msg-area">
+                                                                        
+                                                                          <div class="robo">
+                                                                           <div class="bot">
+                                                                              <img class="booooot-gpt" src="images/robot_PNG23.png" alt="">
+                                                                           </div>
+                                                                               <h2 class="my-bot">HoLo chatBot</h2>
+                                                                          </div>
+                                                                     </div> 
+                                                                     <div class="input-chat">
+                                                                          <input id="end-html" type="text" placeholder="new message" id="text">
+                                                                          <i class="fa fa-send " id="send-gpt" aria-hidden="true"></i>
+                                                                     </div>      
+                                                                 </div>
+                                                      </div>
+                                                 </div>
+                                         </div>
+                               </div>                          
+                         </div>
+
+                         <div class="slide">
+                                        <p class="learn">
+                                          how can i help you my dear
+                                        </p>
+                                <div class="div-publicity">
+                                        <div class="img-publicity">
+                                          <img src="images/header.jpg" alt="" class="publicity">
+                                          
+                                        </div>
+                                        <div class="img-publicity">
+                                          <img src="images/project-img.jpg" alt="" class="publicity">
+                                        </div>
+                                        <div class="img-publicity">
+                                          <img src="images/service-1.jpg" alt="" class="publicity">
+                                        </div>
+                                        <div class="img-publicity">
+                                          <img src="images/service-2.jpg" alt="" class="publicity">
+                                        </div>
+                                        <div class="img-publicity">
+                                          <img src="images/service-3.jpg" alt="" class="publicity">
+                                        </div>
+                                        <div class="img-publicity">
+                                          <img src="images/service-4.jpg" alt="" class="publicity">
+                                        </div>
+                                        
+                                </div>
+                              
+                         </div>
+                         
+                     </div>
+                     
+                     <div class="buttons">
+                         <button class="btnns active"></button>
+                         <button class="btnns"></button>
+                         <!-- <button class="btnns"></button> -->
+                         <button class="btnns"></button>
+                     </div>
+                     
+                     <!-- get all app in our phone -->
+                 </div>
+                               <!-- end-software -->
+                               
+                        </div>
+
+                        <!-- end-Menusoftware -->
+                   </div>
+                  <!-- other -->
+               </div>
+               
+            </div> 
+            <!-- costume phone card -->
+            
+      </div>
+ </div>  
+ 
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.21.1/axios.min.js" integrity="sha512-bZS47S7sPOxkjU/4Bt0zrhEtWx0y0CRkhEp8IckzK+ltifIIE9EMIMTuT/mEzoIMewUINruDBIR/jJnbguonqQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+ </script>
+</body>
+<script type="text/javascript">
+     function start() {
+      let res_msg = document.createElement('div')
+      res_msg.innerHTML="hello myself HoLo, how can i help you"
+      res_msg.setAttribute('class','left')
+      document.getElementById('msg-area').appendChild(res_msg)
+      
+     }
+     
+     document.getElementById('send-gpt').addEventListener("click", async(e)=>{
+
+      e.preventDefault()
+
+      var req = document.getElementById("end-html").value
+
+      if (req== undefined || req=="") {
+         
+      }else{
+         var res = ""
+         await axios.get(`https://api.monkedev.com/fun/chat?msg=${req}`).then(data=>{
+            res = JSON.stringify(data.data.response)
+         })
+         let msg_req = document.createElement('div')
+         let msg_res = document.createElement('div')
+
+
+         let cont1 = document.createElement('div')
+         let cont2 = document.createElement('div')
+
+
+         cont1.setAttribute('class','msgcon1')
+         cont2.setAttribute('class','msgcon2')
+
+         msg_req.innerHTML=req
+         msg_res.innerHTML=res
+
+         msg_req.setAttribute('class','right')
+         msg_res.setAttribute('class','left')
+
+         let message = document.getElementById('msg-area')
+
+         message.appendChild(cont1)
+         message.appendChild(cont2)
+
+
+         cont1.appendChild(msg_req)
+         cont2.appendChild(msg_res)
+
+
+         document.getElementById('end-html').value=""
+         function scroll() {
+            var sssScroll = document.getElementById('msg-area')
+            sssScroll.scrollTop=sssScroll.scrollHeight
+         }
+         scroll()
+      }
+     })
+</script>
+</html>
