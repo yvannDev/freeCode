@@ -1,0 +1,503 @@
+@import url("https://fonts.goolgeapis.com/css2?familly=Nunito:wght@200;300;400;600; 700&display=swap");
+:root {
+  --green--: #27ae60;
+  --black--: #192a56;
+  --light-color: #666;
+  --blue--: #0676d1;
+  --box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.baniere {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), #0676d1),
+    url(baniere.jpg) center/cover no-repeat;
+  height: 115vh;
+}
+
+.logo img {
+  width: 80px;
+  position: absolute;
+  top: 15%;
+  left: 3%;
+}
+
+.Baniere-text {
+  text-align: center;
+  color: #fff;
+  padding-top: 150px;
+}
+
+.Baniere-text h1 {
+  font-size: 40px;
+}
+
+.Baniere-text p {
+  font-size: 20px;
+  font-style: italic;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: -60px;
+  background: #fff;
+  padding: 1rem 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1000;
+  box-shadow: var(--box-shadow);
+}
+
+header .logo {
+  color: var(--black--);
+  font-size: 1.5rem;
+  font-weight: bolder;
+}
+
+header .logo i {
+  color: var(--green--);
+}
+
+header .navbar a {
+  font-size: 1rem;
+  border-radius: 0.3rem;
+  padding: 0.5rem 0.8rem;
+  color: var(--light-color);
+}
+
+header .navbar img {
+  height: 1.5rem;
+  width: 1.5rem;
+  border-radius: 5px;
+  margin-bottom: -5px;
+  margin-right: -5px;
+}
+
+header .navbar a:hover {
+  color: #fff;
+  background: var(--blue--);
+  text-decoration: underline;
+  transition: 0.6s ease-in;
+}
+
+nav button {
+  font-size: 0.9rem;
+  color: var(--light-color);
+  outline: none;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-family: sans-serif;
+  border-radius: 0.3rem;
+  padding: 0.5rem 0.8rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+nav button:hover {
+  color: #fff;
+  background: var(--blue--);
+  text-decoration: underline;
+  transition: 0.6s ease-in;
+}
+
+/*style css pour le formulaire d'inscription et d'identification*/
+#login-form {
+  display: none;
+}
+
+.form-box {
+  width: 380px;
+  height: 480px;
+  position: relative;
+  margin: 2% auto;
+  background: rgba(248, 196, 53, 0.788);
+  padding: 10px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.button-box {
+  width: 220px;
+  margin: 35px auto;
+  position: relative;
+  box-shadow: 0 0 15px 9px #0676d1;
+  border-radius: 30px;
+}
+
+.toggle-btn {
+  padding: 10px 30px;
+  cursor: pointer;
+  background: transparent;
+  outline: none;
+  border: 0;
+  position: relative;
+}
+
+#btn {
+  top: 0;
+  left: 0;
+  position: absolute;
+  width: 110px;
+  height: 100%;
+  background: #f3b693;
+  border-radius: 30px;
+  transition: 0.5s;
+}
+
+.input-group-login {
+  top: 150px;
+  position: absolute;
+  width: 300px;
+  transition: 0.6s;
+}
+
+.input-group-register {
+  top: 120px;
+  position: absolute;
+  width: 300px;
+  transition: 0.6s;
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px 0;
+  margin: 5px 0;
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
+  border-bottom: 1px solid #999;
+  background: transparent;
+}
+
+.submit-btn {
+  width: 85%;
+  padding: 10px 30px;
+  cursor: pointer;
+  display: block;
+  margin: auto;
+  background: #f3c693;
+  border: 0;
+  outline: none;
+  border-radius: 30px;
+}
+
+.check-box {
+  margin: 30px 10px 34px 0;
+}
+
+.check-box span {
+  color: #777;
+  font-size: 12px;
+  bottom: 68px;
+  position: absolute;
+}
+
+#login {
+  left: 50px;
+}
+
+#login input {
+  color: white;
+  font-size: 15;
+}
+
+#register {
+  left: 450px;
+}
+
+#register input {
+  color: white;
+  font-size: 15;
+}
+
+.footer .box-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+  gap: 1.5rem;
+}
+
+.footer .box-container .box h3 {
+  padding: 0.5rem 0;
+  font-size: 1.5rem;
+  color: var(--black--);
+}
+
+.footer .box-container .box a {
+  display: block;
+  padding: 0.5rem 0;
+  font-size: 1rem;
+  color: var(--light-color);
+}
+
+.footer .box-container .box a:hover {
+  color: var(--green--);
+  text-decoration: underline;
+}
+
+.footer .credit {
+  text-align: center;
+  border-top: 0.1rem solid rgba(0, 0, 0, 0.1);
+  font-size: 1rem;
+  color: var(--black--);
+  padding: 0.5rem;
+  padding-top: 1rem;
+  margin-top: 1rem;
+}
+
+.footer .credit span {
+  color: var(--green--);
+}
+
+/* Media Queries pour responsive */
+@media (max-width: 768px) {
+  .baniere {
+    height: 100vh;
+  }
+
+  .logo img {
+    width: 60px;
+    top: 10%;
+    left: 3%;
+  }
+
+  .Baniere-text {
+    padding-top: 120px;
+  }
+
+  .Baniere-text h1 {
+    font-size: 30px;
+  }
+
+  .Baniere-text p {
+    font-size: 16px;
+  }
+
+  header {
+    padding: 1rem 5%;
+    right: 0;
+  }
+
+  header .navbar a {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.6rem;
+  }
+
+  nav button {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.6rem;
+  }
+
+  .form-box {
+    width: 320px;
+    height: 420px;
+  }
+
+  .button-box {
+    width: 200px;
+    margin: 30px auto;
+  }
+
+  .toggle-btn {
+    padding: 8px 25px;
+  }
+
+  #btn {
+    width: 100px;
+  }
+
+  .input-group-login,
+  .input-group-register {
+    width: 280px;
+  }
+
+  .submit-btn {
+    width: 80%;
+    padding: 8px 25px;
+  }
+
+  .footer .box-container {
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .baniere {
+    height: 90vh;
+  }
+
+  .Baniere-text {
+    padding-top: 100px;
+  }
+
+  .Baniere-text h1 {
+    font-size: 25px;
+  }
+
+  .Baniere-text p {
+    font-size: 14px;
+  }
+
+  header .logo {
+    font-size: 1.2rem;
+  }
+
+  header .navbar a {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.5rem;
+  }
+
+  nav button {
+    font-size: 0.7rem;
+    padding: 0.3rem 0.5rem;
+  }
+
+  .form-box {
+    width: 280px;
+    height: 380px;
+  }
+
+  .button-box {
+    width: 180px;
+    margin: 25px auto;
+  }
+
+  .toggle-btn {
+    padding: 6px 20px;
+  }
+
+  #btn {
+    width: 90px;
+  }
+
+  .input-group-login,
+  .input-group-register {
+    width: 250px;
+  }
+
+  .input-field {
+    padding: 8px 0;
+    margin: 4px 0;
+  }
+
+  .submit-btn {
+    width: 75%;
+    padding: 6px 20px;
+  }
+
+  .footer .box-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .baniere {
+    height: 80vh;
+  }
+
+  .logo img {
+    width: 50px;
+    top: 5%;
+    left: 2%;
+  }
+
+  .Baniere-text {
+    padding-top: 80px;
+  }
+
+  .Baniere-text h1 {
+    font-size: 20px;
+  }
+
+  .Baniere-text p {
+    font-size: 12px;
+  }
+
+  header {
+    padding: 0.5rem 3%;
+  }
+
+  header .logo {
+    font-size: 1rem;
+  }
+
+  header .navbar a {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.4rem;
+  }
+
+  nav button {
+    font-size: 0.6rem;
+    padding: 0.2rem 0.4rem;
+  }
+
+  .form-box {
+    width: 250px;
+    height: 350px;
+    margin: 1% auto;
+    padding: 8px;
+  }
+
+  .button-box {
+    width: 160px;
+    margin: 20px auto;
+  }
+
+  .toggle-btn {
+    padding: 5px 15px;
+    font-size: 14px;
+  }
+
+  #btn {
+    width: 80px;
+  }
+
+  .input-group-login {
+    top: 120px;
+  }
+
+  .input-group-register {
+    top: 100px;
+  }
+
+  .input-group-login,
+  .input-group-register {
+    width: 220px;
+  }
+
+  .input-field {
+    padding: 6px 0;
+    margin: 3px 0;
+    font-size: 14px;
+  }
+
+  .submit-btn {
+    width: 70%;
+    padding: 5px 15px;
+    font-size: 14px;
+  }
+
+  .check-box span {
+    font-size: 10px;
+    bottom: 60px;
+  }
+
+  .footer .box-container .box h3 {
+    font-size: 1.2rem;
+  }
+
+  .footer .box-container .box a {
+    font-size: 0.9rem;
+  }
+
+  .footer .credit {
+    font-size: 0.9rem;
+  }
+}

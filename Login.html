@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-compatible" content="id=edge">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/js/bootstrap.min.js">
+    <link rel="stylesheet" href="Style1.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <section class="baniere" id="baniere">
+        <div class="logo">
+            <img src="logo.jpg" alt="">
+        </div>
+        <div class="Baniere-text">
+            <h1>Inscription/Identification a la Bibliotheque</h1>
+            <p>Pour vous enregistrer ou vous identifier, taper sur le botton "Login"</p>    
+        </div>
+        <div class="login-page" id="login-form">
+            <div class="form-box">
+                <div class="button-box">
+                    <div id="btn"></div>
+                    <button type="button" onclick="login()" class="toggle-btn">Log In</button>
+                    <button type="button" onclick="register()" class="toggle-btn">Register</button>
+                </div>
+                <form id="login" class="input-group-login">
+                    <input type="email" class="input-field" placeholder="Email Id" required>
+                    <input type="password" class="input-field" placeholder="Enter Password" required>
+                    <input type="text" class="input-field" placeholder="classe" required><br>
+                    <input type="checkbox" class="check-box"><span>Remember Password</span>
+                    <button type="submit" class="submit-btn">Log in</button>
+                </form>
+                <form id="register" class="input-group-register">
+                    <input type="text" class="input-field"  placeholder="First Name" required>
+                    <span id='FIRST name_manquant'></span>
+                    <input type="text" class="input-field" placeholder="Last Name" required>
+                    <input type="text" class="input-field" placeholder="classe" required>
+                    <input type="email" class="input-field" placeholder="Email Id" required>
+                    <input type="password" class="input-field" placeholder="Enter Password" required>
+                    <input type="password" class="input-field" placeholder="Confirm Password" required>
+                    <input type="checkbox" class="check-box" required><span>J'accepte les conditions d'utilisation</span>
+                    <button type="submit" class="submit-btn" id="'bouton_envoi'">Register</button>
+                    <script src="js/tagne.js"></script>
+                </form>
+            </div>
+        </div>
+    </section>
+    <header>
+        <a href="#" class="logo"><i class="fas-fa-untensils"></i>Bibliotheque</a>
+
+        <nav class="navbar">
+            <a href="Acceuil.html">Acceuil</a>
+            <a href="Acceuil.html#livre">Livres</a>
+            <a href="Acceuil.html#presentation">InformationSup</a>
+            <a href="#contact">Contact</a>
+            <img src="studen.jfif" alt="">
+            <button class="loginbtn" onclick="document.getElementById('login-form').style.display='block'" style="width: auto;">Login</button>
+        </nav>
+    </header>
+    <!--Creation du peid de page-->
+    <section class="footer" id="contact">
+        <div class="box-container">
+            <div class="box">
+                <h3>Liens rapides</h3>
+                <a href="Acceuil.html">Acceuil</a>
+                <a href="Acceuil.html#presentation">InformationSup</a>
+                <a href="Acceuil.html#livre">Livres</a>
+                <a href="Login.html">Login</a>
+            </div>
+            <div class="box">
+                <h3>Contact info</h3>
+                <a href="#">+237 678 912 093</a>
+                <a href="#">+237 798 260 987</a>
+                <a href="#">LyceeDeBandjoun@gmail.com</a>
+                <a href="#">LYBAN@gmial.com</a>
+            </div>
+            <div class="box">
+                <h3>flow us</h3>
+                <a href="#">facebook</a>
+                <a href="#">twitter</a>
+                <a href="#">WhatsApp</a>
+                <a href="#">Telegram</a>
+            </div>
+        </div>
+        <div class="credit">Copyrigth @2022 by <span>Yvan #LaFlemme</span></div>
+    </section>
+    <!--Ce script est pour faire apparetre le formulaire suivant, soit Register soit Login-->
+    <script>
+        var x = document.getElementById('login');
+        var y = document.getElementById('register');
+        var z = document.getElementById('btn');
+
+        function register()
+        {
+            x.style.left='-400px';
+            y.style.left='50px';
+            z.style.left='110px';
+        }
+        function login()
+        {
+            x.style.left='50px';
+            y.style.left='450px';
+            z.style.left='0px';
+        }
+    </script>
+    <!---Ce scrip est pour faire disparetre le formulaire lorsqu'on clique or du formulaire-->
+    <script>
+        var modal = document.getElementById('login-form');
+        window.onclick = function(event){
+            
+            if (event.target == modal){
+                modal.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
