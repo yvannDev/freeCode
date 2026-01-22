@@ -1,0 +1,110 @@
+body {
+    background: linear-gradient(135deg, #232526, #414345);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.calculator {
+    background: rgba(34, 40, 49, 0.95);
+    border-radius: 30px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    padding: 2rem;
+    width: 340px;
+    transition: box-shadow 0.3s;
+    animation: popIn 0.7s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+@keyframes popIn {
+    0% { transform: scale(0.7); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.display {
+    background: #181920;
+    color: #fff;
+    font-size: 2.5rem;
+    border-radius: 15px;
+    padding: 1.2rem 1rem;
+    margin-bottom: 1.5rem;
+    text-align: right;
+    letter-spacing: 2px;
+    min-height: 3.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    transition: background 0.3s;
+    user-select: all;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.btn {
+    background: #222831;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.3rem;
+    padding: 1rem 0;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+    transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+    outline: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn:active {
+    background: #393e46;
+    transform: scale(0.97);
+}
+
+.btn.operator {
+    background: linear-gradient(135deg, #00adb5, #008891);
+    color: #fff;
+    font-weight: bold;
+    box-shadow: 0 2px 12px rgba(0,173,181,0.15);
+}
+
+.btn.equal {
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+    color: #222831;
+    font-weight: bold;
+    box-shadow: 0 2px 12px rgba(255,210,0,0.15);
+    grid-column: 4;
+    animation: pulse 1.5s infinite alternate;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(255,210,0,0.3); }
+    100% { box-shadow: 0 0 16px 8px rgba(255,210,0,0.15); }
+}
+
+.btn[data-action="clear"] {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: #fff;
+    font-weight: bold;
+}
+
+.btn[data-action="back"] {
+    background: linear-gradient(135deg, #434343, #000000);
+    color: #fff;
+}
+
+.btn[data-action="percent"] {
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    color: #fff;
+}
+
+.btn:hover {
+    filter: brightness(1.15);
+    box-shadow: 0 4px 16px rgba(0,173,181,0.10);
+}
+
+.btn:focus {
+    outline: 2px solid #00adb5;
+}
